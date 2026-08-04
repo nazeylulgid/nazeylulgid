@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there, I'm Naz Eylül Giderçay 👋
 
-<!--
-**nazeylulgid/nazeylulgid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mathematics Student at Yıldız Technical University | Data & Analytics Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🎓 **Education:** Undergraduate Student in **Mathematics** at **Yıldız Technical University**
+- 💼 **Experience:** Former Assistant Teacher (Sept 2025 - Mar 2026)
+- 🔭 **I’m currently learning:** Data Analysis, Python, SQL, Applied Mathematics
+- 🌐 **Languages:** English (C1 - FCE Cambridge), Spanish (B1 - DELE)
+- 📫 **How to reach me:** [eylul.gidercay@std.yildiz.edu.tr](mailto:eylul.gidercay@std.yildiz.edu.tr)
+
+---
+
+### 🛠️ Tech & Skills
+
+- **Programming & Databases:** `Python` `SQL`
+- **Languages:** English (C1), Spanish (B1)
+- **Soft Skills:** Event Management, International Youth Projects, Team Collaboration
+
+---
+
+### 📌 Projects & Activities
+
+
+- **YTU Data Science Club:** Completed intensive training modules in SQL and Python; active involvement in data projects.
+
+
+---
+
+### 📬 Connect with Me
+
+- 📧 **Email:** eylul.gidercay@std.yildiz.edu.tr
+
